@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5" />
+<title>Gurjan Interior — Interior Design Studio</title>
+<meta name="description" content="Timeless, magnetic interiors by Gurjan Interior. Twenty Four years of quietly luxurious homes, offices, kitchens & balconies across India." />
+<meta name="keywords" content="Gurjan Interior, interior design studio, luxury home interior, modular kitchen design, office interior design, balcony makeover, full home styling, Mumbai interior designer" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://www.gurjaninteriors.in/" />
+
+<!-- Open Graph / Facebook / WhatsApp / Telegram / LinkedIn -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.gurjaninteriors.in/" />
+<meta property="og:title" content="Gurjan Interior — Interior Design Studio" />
+<meta property="og:description" content="Timeless, magnetic interiors by Gurjan Interior. Twenty Four years of quietly luxurious homes, offices, kitchens & balconies across India." />
+<meta property="og:image" content="https://i.ibb.co/Y4nn86kZ/1000190830.png" />
+<meta property="og:site_name" content="Gurjan Interior" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Gurjan Interior — Interior Design Studio" />
+<meta name="twitter:description" content="Timeless, magnetic interiors by Gurjan Interior. Twenty Four years of quietly luxurious homes, offices, kitchens & balconies across India." />
+<meta name="twitter:image" content="https://i.ibb.co/Y4nn86kZ/1000190830.png" />
+
+<!-- Favicon & Icons -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23fadadd'/%3E%3Ctext x='50' y='66' font-family='serif' font-size='56' font-weight='700' text-anchor='middle' fill='%231a1a1a'%3EH%3C/text%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23fadadd'/%3E%3Ctext x='50' y='66' font-family='serif' font-size='56' font-weight='700' text-anchor='middle' fill='%231a1a1a'%3EH%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<style>
+/* ————————————————————————————————————————————— TOKENS */
+:root{
+  --white:#ffffff;
+  --paper:#fbfaf7;
+  --pink:#fadadd;
+  --pink-soft:#fde7ea;
+  --pink-deep:#e8a9b0;
+  --yellow:#fff5e1;
+  --yellow-soft:#fffbea;
+  --yellow-deep:#e9c987;
+  --ink:#141412;
+  --ink-2:#3a3a37;
+  --mute:#8a877e;
+  --line:#eae7df;
+  --shadow-sm:0 1px 2px rgba(20,20,18,.04),0 2px 6px rgba(20,20,18,.04);
+  --shadow-md:0 12px 30px -14px rgba(20,20,18,.18),0 2px 6px rgba(20,20,18,.04);
+  --shadow-lg:0 40px 80px -30px rgba(20,20,18,.28);
+  --serif:"Fraunces",ui-serif,Georgia,serif;
+  --sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,monospace;
+  --easing:cubic-bezier(.22,1,.36,1);
+  --easing-2:cubic-bezier(.7,0,.2,1);
+  --container:1360px;
+  --gutter:clamp(20px,4vw,60px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden;font-size:16px;line-height:1.55;letter-spacing:-.005em}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,textarea{font:inherit;color:inherit;background:none;border:0;outline:0}
+::selection{background:var(--pink);color:var(--ink)}
+
+/* ————————————————————————————————————————————— TYPOGRAPHY */
+p { font-weight: 500; } /* Make general content paragraphs slightly bolder */
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
+.eyebrow .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pink-deep);margin-right:10px;vertical-align:middle;transform:translateY(-1px)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.03em;line-height:.98;font-variation-settings:"opsz" 144,"SOFT" 30}
+h1{font-size:clamp(56px,10vw,168px)}
+h2{font-size:clamp(44px,6.4vw,104px);line-height:.96}
+h3{font-size:clamp(28px,3.4vw,56px);line-height:1.04}
+h4{font-size:clamp(20px,1.6vw,26px);line-height:1.15;letter-spacing:-.02em}
+.italic{font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 100}
+.lead{font-family:var(--serif);font-size:clamp(22px,2vw,30px);line-height:1.28;letter-spacing:-.015em;color:var(--ink-2);font-weight:300}
+.p{font-size:17px;line-height:1.65;color:var(--ink-2);max-width:58ch}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+
+/* container */
+.wrap{max-width:var(--container);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.wrap-fluid{padding-left:var(--gutter);padding-right:var(--gutter)}
+section{position:relative}
+
+/* ————————————————————————————————————————————— PRELOADER */
+.preloader{position:fixed;inset:0;z-index:9999;background:var(--paper);display:flex;align-items:center;justify-content:center;transition:opacity .8s var(--easing),visibility .8s}
+.preloader.done{opacity:0;visibility:hidden}
+.pl-inner{width:min(560px,80vw);text-align:center}
+.pl-count{font-family:var(--serif);font-size:clamp(80px,14vw,180px);line-height:1;font-weight:300;color:var(--ink);letter-spacing:-.04em;font-variation-settings:"opsz" 144,"SOFT" 60}
+.pl-bar{height:1px;background:var(--line);margin-top:28px;position:relative;overflow:hidden}
+.pl-bar span{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0);animation:pl 2.4s var(--easing-2) forwards}
+.pl-label{margin-top:14px;display:flex;justify-between:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--mute);text-transform:uppercase}
+@keyframes pl{to{transform:scaleX(1)}}
+
+/* ————————————————————————————————————————————— NAVIGATION */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:22px 0;transition:background .5s var(--easing),padding .4s var(--easing),box-shadow .4s var(--easing),backdrop-filter .4s var(--easing)}
+.nav.solid{background:rgba(251,250,247,.86);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);box-shadow:0 1px 0 rgba(20,20,18,.05);padding:16px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-menu{display:flex;align-items:center;gap:38px}
+.nav-menu a{font-size:14px;font-weight:500;color:var(--ink);position:relative;padding:6px 0;letter-spacing:-.005em}
+.nav-menu a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--easing)}
+.nav-menu a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-menu .num{font-family:var(--mono);font-size:10px;color:var(--mute);margin-right:6px;letter-spacing:.1em}
+.cta{display:inline-flex;align-items:center;gap:10px;padding:12px 22px 12px 24px;background:var(--pink);color:var(--ink);border-radius:999px;font-size:13px;font-weight:600;letter-spacing:-.005em;transition:transform .4s var(--easing),background .3s var(--easing),box-shadow .4s var(--easing)}
+.cta:hover{background:var(--pink-deep);transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(232,169,176,.9)}
+.cta .arrow{width:16px;height:16px;border-radius:50%;background:var(--ink);color:var(--pink);display:inline-flex;align-items:center;justify-content:center;font-size:10px;transition:transform .4s var(--easing)}
+.cta:hover .arrow{transform:rotate(-45deg)}
+.hamburger{display:none;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);align-items:center;justify-content:center;position:relative}
+.hamburger span{display:block;width:16px;height:1.2px;background:currentColor;position:absolute;transition:transform .4s var(--easing),opacity .3s}
+.hamburger span:nth-child(1){transform:translateY(-4px)}
+.hamburger span:nth-child(2){transform:translateY(4px)}
+.hamburger.open span:nth-child(1){transform:rotate(45deg)}
+.hamburger.open span:nth-child(2){transform:rotate(-45deg)}
+
+/* MOBILE MENU - REDUCED SIZE */
+.mobile-menu{position:fixed;top:0;left:0;height:100%;width:280px;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:var(--paper);z-index:1000;padding:16px 24px;display:flex;flex-direction:column;gap:4px;transform:translateX(-100%);transition:transform 0.3s ease;}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{font-family:var(--serif);font-size:22px;letter-spacing:-.02em;color:var(--ink);border-bottom:1px solid var(--line);padding:12px 0;display:flex;justify-between:space-between;align-items:baseline}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu a .num{font-family:var(--mono);font-size:10px;color:var(--mute);letter-spacing:.2em}
+
+/* ————————————————————————————————————————————— LOGO */
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:44px;height:44px;transition:transform .6s var(--easing)}
+.logo:hover svg{transform:rotate(-8deg)}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text .n{font-family:var(--serif);font-size:19px;letter-spacing:-.02em;font-weight:500;font-variation-settings:"opsz" 144}
+.logo-text .s{font-family:var(--mono);font-size:9.5px;letter-spacing:.28em;color:var(--mute);text-transform:uppercase;margin-top:3px}
+
+/* ————————————————————————————————————————————— HERO */
+.hero{position:relative;height:100vh;min-height:720px;overflow:hidden;background:var(--paper);isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s var(--easing);will-change:opacity}
+.hero-slide.active{opacity:1}
+.hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,18,0) 20%,rgba(20,20,18,.12) 55%,rgba(20,20,18,.55) 100%),radial-gradient(ellipse at 30% 40%,rgba(255,245,225,.15),transparent 55%)}
+.hero-slide .img-wrap{position:absolute;inset:-6% -3%;overflow:hidden}
+.hero-slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 8s linear;will-change:transform}
+.hero-slide.active img{transform:scale(1)}
+.hero-content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--gutter) clamp(60px,10vh,110px);max-width:var(--container);margin:0 auto;width:100%}
+.hero-eyebrow{color:var(--paper);opacity:.85;margin-bottom:22px}
+.hero-eyebrow .dot{background:var(--pink)}
+.hero-title{color:var(--paper);font-size:clamp(56px,10.4vw,168px);letter-spacing:-.04em;line-height:.94;max-width:14ch;font-weight:300;font-variation-settings:"opsz" 144,"SOFT" 30}
+.hero-title .line{display:block;overflow:hidden}
+.hero-title .line span{display:block;transform:translateY(105%);transition:transform 1.3s var(--easing) var(--d,0s)}
+.hero-slide.active .hero-title .line span{transform:translateY(0)}
+.hero-title em{font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 100;color:var(--pink)}
+.hero-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-top:44px;flex-wrap:wrap}
+.hero-sub{color:var(--paper);opacity:.82;font-family:var(--serif);font-size:clamp(17px,1.4vw,22px);max-width:44ch;line-height:1.35;font-weight:300}
+.hero-actions{display:flex;align-items:center;gap:14px}
+.btn-primary{display:inline-flex;align-items:center;gap:14px;padding:16px 22px 16px 28px;background:var(--paper);color:var(--ink);border-radius:999px;font-size:14px;font-weight:600;transition:transform .4s var(--easing),background .3s}
+.btn-primary:hover{background:var(--pink);transform:translateY(-2px)}
+.btn-primary .arrow{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);display:inline-flex;align-items:center;justify-content:center;font-size:11px;transition:transform .4s var(--easing)}
+.btn-primary:hover .arrow{transform:rotate(-45deg);background:var(--ink)}
+.btn-ghost{color:var(--paper);font-size:13px;letter-spacing:.02em;padding:14px 6px;border-bottom:1px solid rgba(255,255,255,.35);font-weight:500}
+.btn-ghost:hover{border-color:var(--pink)}
+
+/* hero side rail */
+.hero-rail{position:absolute;left:var(--gutter);top:50%;transform:translateY(-50%);z-index:3;display:flex;flex-direction:column;gap:14px}
+.hero-dot{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer}
+.hero-dot i{width:6px;height:6px;background:rgba(255,255,255,.4);border-radius:50%;transition:background .4s,transform .4s}
+.hero-dot.active i{background:var(--pink);transform:scale(1.6)}
+.hero-dot::after{content:attr(data-i);position:absolute;left:100%;margin-left:12px;font-family:var(--mono);font-size:10px;color:rgba(255,255,255,.5);letter-spacing:.2em;opacity:0;transition:opacity .3s}
+.hero-dot.active::after,.hero-dot:hover::after{opacity:1}
+
+/* hero corner meta */
+.hero-meta{position:absolute;top:calc(80px + 2vh);right:var(--gutter);z-index:3;text-align:right;color:var(--paper);font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;line-height:2;opacity:.75}
+.hero-meta div{display:flex;justify-content:flex-end;gap:10px}
+.hero-scroll{position:absolute;bottom:26px;right:var(--gutter);z-index:3;display:flex;align-items:center;gap:12px;color:var(--paper);font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.75}
+.hero-scroll .line{width:36px;height:1px;background:var(--paper);position:relative;overflow:hidden}
+.hero-scroll .line::after{content:"";position:absolute;inset:0;background:var(--pink);animation:scrollLine 2.4s infinite var(--easing-2)}
+@keyframes scrollLine{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+
+/* parallax float shape */
+.hero-shape{position:absolute;right:-8%;top:14%;width:38vmin;height:38vmin;z-index:1;pointer-events:none;mix-blend-mode:soft-light;opacity:.7}
+.hero-shape svg{width:100%;height:100%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ————————————————————————————————————————————— MARQUEE */
+.marquee{padding:34px 0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;position:relative}
+.marquee-track{display:flex;gap:60px;white-space:nowrap;animation:mq 10s linear infinite;will-change:transform}
+.marquee-track span{font-family:var(--serif);font-size:clamp(36px,5.4vw,88px);line-height:1;font-weight:300;letter-spacing:-.03em;color:var(--ink);font-variation-settings:"opsz" 144,"SOFT" 40}
+.marquee-track em{font-style:italic;color:var(--pink-deep);font-variation-settings:"opsz" 144,"SOFT" 100;margin:0 4px}
+.marquee-track i.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--yellow-deep);vertical-align:middle;margin:0 30px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ————————————————————————————————————————————— CHAPTER HEADER */
+.chapter-head{padding-top:clamp(90px,12vh,160px);padding-bottom:clamp(50px,6vh,80px)}
+.chapter-head .row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.chapter-num{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:var(--pink-deep);text-transform:uppercase;font-weight:500}
+.chapter-num em{font-style:normal;color:var(--mute);font-weight:400}
+.chapter-title{margin-top:22px;max-width:16ch}
+.chapter-title em{font-style:italic;color:var(--pink-deep)}
+
+/* ————————————————————————————————————————————— ABOUT */
+.about{padding-bottom:clamp(80px,12vh,160px);position:relative}
+.about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(40px,6vw,110px);align-items:start}
+.portrait-col{position:sticky;top:120px}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--pink-soft);box-shadow:var(--shadow-lg)}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(.15) contrast(1.02)}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,18,0) 60%,rgba(20,20,18,.35))}
+.portrait-cap{position:absolute;bottom:20px;left:22px;right:22px;color:var(--paper);font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;display:flex;justify-content:space-between}
+.portrait-badge{position:absolute;bottom:-32px;right:-32px;width:120px;height:120px;background:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--serif);font-size:12px;line-height:1.2;color:var(--ink);animation:spin 30s linear infinite;box-shadow:var(--shadow-md)}
+.portrait-badge svg{position:absolute;inset:0;width:100%;height:100%}
+.about-copy .lead{margin-top:34px;max-width:32ch}
+.about-copy .lead em{color:var(--pink-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+.about-p{margin-top:40px;font-size:17px;line-height:1.7;color:var(--ink-2);max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px;padding-top:36px;border-top:1px solid var(--line)}
+.stat .n{font-family:var(--serif);font-size:clamp(40px,4.4vw,64px);line-height:1;font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.03em}
+.stat .n em{color:var(--pink-deep);font-style:italic}
+.stat .l{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--mute);text-transform:uppercase;margin-top:10px}
+.signature{margin-top:44px;display:flex;align-items:center;gap:18px}
+.signature svg{width:120px;height:auto}
+.signature .who{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--mute);text-transform:uppercase}
+
+/* ————————————————————————————————————————————— SERVICES */
+.services{background:linear-gradient(180deg,var(--paper) 0%,var(--yellow-soft) 100%);padding-bottom:clamp(80px,12vh,160px);border-top:1px solid var(--line)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc{background:var(--paper);padding:44px 32px 38px;position:relative;overflow:hidden;transition:background .5s var(--easing),transform .5s var(--easing)}
+.svc:hover{background:var(--white)}
+.svc-num{font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--mute)}
+.svc-icon{width:64px;height:64px;margin:32px 0 44px;display:flex;align-items:center;justify-content:center;color:var(--ink);transition:transform .6s var(--easing),color .4s}
+.svc-icon svg{width:100%;height:100%}
+.svc:hover .svc-icon{transform:translateY(-6px);color:var(--pink-deep)}
+.svc h4{font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.svc-line{width:34px;height:2px;background:var(--pink-deep);margin:18px 0 16px;transition:width .5s var(--easing)}
+.svc:hover .svc-line{width:64px}
+.svc-p{font-size:14.5px;line-height:1.55;color:var(--ink-2);max-width:32ch}
+.svc-more{margin-top:28px;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;color:var(--ink)}
+.svc-more i{transition:transform .4s var(--easing)}
+.svc:hover .svc-more i{transform:translateX(4px)}
+
+/* ————————————————————————————————————————————— SERVICES CAROUSEL */
+.company-carousel {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.45);
+  padding: 40px 0;
+  margin-top: 80px;
+  position: relative;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.company-carousel-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: slideCompanyLogos 45s linear infinite;
+}
+.company-carousel-track:hover {
+  animation-play-state: paused;
+}
+.company-carousel-track img {
+  height: 60px;
+  max-height: 60px;
+  width: auto;
+  margin: 0 40px;
+  object-fit: contain;
+}
+@keyframes slideCompanyLogos {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ————————————————————————————————————————————— GALLERY */
+.gallery{padding-bottom:clamp(80px,12vh,160px);background:var(--paper)}
+.gal-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:44px}
+.gal-filter button{padding:11px 20px;border-radius:999px;font-size:13px;font-weight:500;letter-spacing:-.005em;color:var(--ink);border:1px solid var(--line);background:var(--paper);transition:all .35s var(--easing)}
+.gal-filter button:hover{border-color:var(--ink)}
+.gal-filter button.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.gal-filter button .c{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--mute);margin-left:8px}
+.gal-filter button.active .c{color:var(--pink)}
+.masonry{column-count:4;column-gap:14px}
+.masonry .item{break-inside:avoid;margin-bottom:14px;position:relative;overflow:hidden;border-radius:4px;background:var(--pink-soft);cursor:pointer;transition:transform .6s var(--easing),opacity .5s}
+.masonry .item.hide{display:none}
+.masonry .item img{width:100%;height:auto;transition:transform 1s var(--easing);filter:saturate(.95)}
+.masonry .item:hover img{transform:scale(1.05)}
+.masonry .item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,18,0) 40%,rgba(20,20,18,.55));opacity:0;transition:opacity .5s var(--easing)}
+.masonry .item:hover::after{opacity:1}
+.masonry .item .meta{position:absolute;left:16px;right:16px;bottom:14px;color:var(--paper);display:flex;justify-content:space-between;align-items:baseline;opacity:0;transform:translateY(10px);transition:opacity .5s var(--easing),transform .5s var(--easing);z-index:2}
+.masonry .item:hover .meta{opacity:1;transform:translateY(0)}
+.masonry .item .meta .t{font-family:var(--serif);font-size:17px;letter-spacing:-.01em;font-weight:400}
+.masonry .item .meta .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(20,20,18,.94);z-index:200;display:none;align-items:center;justify-content:center;padding:60px 6vw;backdrop-filter:blur(8px)}
+.lb.open{display:flex;animation:fadeIn .4s var(--easing)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.lb img{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 40px 100px -20px rgba(0,0,0,.8)}
+.lb-close,.lb-prev,.lb-next{position:absolute;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.08);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:15px;backdrop-filter:blur(10px);transition:background .3s,transform .3s}
+.lb-close:hover,.lb-prev:hover,.lb-next:hover{background:var(--pink);color:var(--ink);transform:scale(1.05)}
+.lb-close{top:30px;right:30px}
+.lb-prev{left:30px;top:50%;transform:translateY(-50%)}
+.lb-next{right:30px;top:50%;transform:translateY(-50%)}
+.lb-prev:hover,.lb-next:hover{transform:translateY(-50%) scale(1.05)}
+.lb-cap{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--paper);font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+
+/* ————————————————————————————————————————————— REVIEWS */
+.reviews{background:linear-gradient(180deg,var(--paper) 0,var(--pink-soft) 100%);padding-bottom:clamp(80px,12vh,160px);position:relative;overflow:hidden}
+.rv-head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:60px}
+.rv-summary{display:flex;align-items:center;gap:22px}
+.rv-summary .big{font-family:var(--serif);font-size:64px;line-height:1;font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.03em}
+.rv-summary .big em{color:var(--pink-deep);font-style:italic}
+.rv-summary .txt{display:flex;flex-direction:column;gap:4px}
+.rv-summary .stars{color:var(--yellow-deep);font-size:18px;letter-spacing:2px}
+.rv-summary .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;color:var(--mute);text-transform:uppercase}
+.rv-carousel-wrap { position: relative; overflow: hidden; max-width: 600px; margin: 0 auto; border-radius: 10px; }
+.rv-grid{display:flex; gap:0; transition:transform 0.6s var(--easing);}
+.rv{min-width:100%; box-sizing:border-box; background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px 24px;transition:transform .5s var(--easing),box-shadow .5s var(--easing),background .5s;position:relative;overflow:hidden}
+.rv:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);background:var(--white);border-color:transparent}
+.rv-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}
+.rv-num{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--mute)}
+.rv-stars{color:var(--yellow-deep);font-size:12px;letter-spacing:1px}
+.rv-quote{font-family:var(--serif);font-size:18px;line-height:1.4;letter-spacing:-.015em;color:var(--ink);font-weight:500;font-variation-settings:"opsz" 144,"SOFT" 30}
+.rv-quote::before{content:"“";font-family:var(--serif);color:var(--pink-deep);font-size:22px;margin-right:2px;font-weight:400}
+.rv-quote::after{content:"”";font-family:var(--serif);color:var(--pink-deep);font-size:22px;margin-left:2px;font-weight:400}
+.rv-who{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.rv-who img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--pink-soft)}
+.rv-who .nm{font-size:13.5px;font-weight:600;letter-spacing:-.005em;color:var(--ink);line-height:1.2}
+.rv-who .pj{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--mute);text-transform:uppercase;margin-top:3px}
+
+/* ————————————————————————————————————————————— CONTACT */
+.contact{background:var(--paper);padding-bottom:clamp(70px,10vh,120px)}
+.contact-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,80px);align-items:stretch}
+.cf{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:44px 40px}
+.cf h3{font-size:38px;line-height:1;letter-spacing:-.02em;margin-bottom:8px}
+.cf h3 em{color:var(--pink-deep);font-style:italic}
+.cf .sub{font-size:15px;color:var(--ink-2);margin-bottom:34px;max-width:38ch}
+.field{position:relative;margin-bottom:22px}
+.field input,.field textarea{width:100%;padding:16px 4px 12px;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink);transition:border-color .3s}
+.field textarea{resize:vertical;min-height:88px;padding-top:20px}
+.field label{position:absolute;top:16px;left:4px;font-size:15px;color:var(--mute);pointer-events:none;transition:transform .35s var(--easing),color .3s,font-size .3s}
+.field input:focus,.field textarea:focus{border-color:var(--ink)}
+.field input:focus + label,.field textarea:focus + label,.field.filled label{transform:translateY(-16px);font-size:11px;color:var(--pink-deep);letter-spacing:.14em;text-transform:uppercase}
+.cf-submit{margin-top:14px;display:inline-flex;align-items:center;gap:14px;padding:16px 24px 16px 28px;background:var(--ink);color:var(--paper);border-radius:999px;font-size:14px;font-weight:600;transition:transform .4s var(--easing),background .3s}
+.cf-submit:hover{transform:translateY(-2px);background:var(--pink-deep)}
+.cf-submit .arrow{width:26px;height:26px;border-radius:50%;background:var(--paper);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:11px;transition:transform .4s var(--easing)}
+.cf-submit:hover .arrow{transform:rotate(-45deg)}
+.cf-toast{margin-top:16px;padding:12px 16px;border-radius:8px;background:var(--yellow-soft);border:1px solid var(--yellow-deep);color:var(--ink);font-size:13px;display:none}
+.cf-toast.show{display:block;animation:fadeIn .4s}
+.cinfo{display:flex;flex-direction:column;gap:22px}
+.cinfo-block{background:var(--pink-soft);border-radius:14px;padding:34px 32px;position:relative;overflow:hidden;flex-grow:0}
+.cinfo-block:nth-child(2){background:var(--yellow-soft)}
+.cinfo-block .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
+.cinfo-block .val{font-family:var(--serif);font-size:22px;letter-spacing:-.015em;color:var(--ink);font-weight:400;line-height:1.25}
+.cinfo-block .val a:hover{color:var(--pink-deep)}
+.cinfo-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cinfo-list .cinfo-block{padding:24px 24px}
+.cinfo-list .val{font-size:17px}
+.map-wrap{border-radius:14px;overflow:hidden;position:relative;background:var(--pink-soft);flex:1;min-height:280px}
+.map-wrap iframe{width:100%;height:100%;min-height:280px;border:0;filter:grayscale(.35) contrast(1.02)}
+.map-tag{position:absolute;bottom:16px;left:16px;background:var(--paper);border-radius:999px;padding:8px 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;box-shadow:var(--shadow-sm)}
+
+/* ————————————————————————————————————————————— FOOTER */
+.footer{background:var(--ink);color:var(--paper);padding:80px 0 26px;position:relative;overflow:hidden}
+.footer .huge{font-family:var(--serif);font-size:clamp(60px,14vw,220px);line-height:.9;font-weight:300;letter-spacing:-.04em;color:var(--paper);font-variation-settings:"opsz" 144,"SOFT" 40;margin-bottom:60px}
+.footer .huge em{color:var(--pink);font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 100}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-top:44px;border-top:1px solid rgba(255,255,255,.1)}
+.foot-col h5{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin-bottom:20px;font-weight:500}
+.foot-col a{display:block;padding:6px 0;font-size:14.5px;color:rgba(255,255,255,.85);transition:color .3s,transform .3s var(--easing)}
+.foot-col a:hover{color:var(--pink);transform:translateX(4px)}
+.foot-col p{font-size:14px;color:rgba(255,255,255,.7);line-height:1.6;max-width:36ch}
+.foot-social{display:flex;gap:10px;margin-top:20px}
+.foot-social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;justify-content:center;color:var(--paper);font-size:14px;padding:0}
+.foot-social a:hover{background:var(--pink);color:var(--ink);transform:translateY(-3px)}
+.foot-bot{display:flex;justify-content:space-between;align-items:center;padding-top:26px;margin-top:60px;border-top:1px solid rgba(255,255,255,.1);font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);gap:20px;flex-wrap:wrap}
+.top-btn{position:fixed;bottom:24px;right:24px;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--paper);z-index:80;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .5s var(--easing),transform .5s var(--easing);box-shadow:var(--shadow-lg)}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--pink);color:var(--ink);transform:translateY(-4px)}
+
+/* ————————————————————————————————————————————— REVEALS */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s var(--easing),transform 1.1s var(--easing)}
+.reveal.in{opacity:1;transform:none}
+.reveal-1{transition-delay:.06s}
+.reveal-2{transition-delay:.14s}
+.reveal-3{transition-delay:.22s}
+.reveal-4{transition-delay:.3s}
+.reveal-slow{transition-duration:1.4s}
+.mask-line{overflow:hidden;display:block}
+.mask-line > span{display:block;transform:translateY(105%);transition:transform 1.1s var(--easing) var(--d,0s)}
+.mask-line.in > span,.in .mask-line > span,.reveal.in .mask-line > span{transform:translateY(0)}
+
+/* ————————————————————————————————————————————— RESPONSIVE */
+@media (max-width:1100px){
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .portrait-col{position:static;max-width:420px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .masonry{column-count:3}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (max-width:760px){
+  .nav-menu{display:none}
+  .hamburger{display:inline-flex}
+  .nav .cta{display:none}
+  .hero{min-height:640px}
+  .hero-title{font-size:clamp(48px,13vw,90px)}
+  .hero-meta{display:none}
+  .hero-rail{left:12px;gap:8px}
+  .hero-dot{width:22px;height:22px}
+  .hero-dot::after{display:none}
+  .marquee-track{gap:36px}
+  .svc-grid{grid-template-columns:1fr}
+  .svc{padding:36px 26px}
+  .company-carousel { padding: 30px 0; margin-top: 50px; }
+  .company-carousel-track img { height: 40px; max-height: 40px; margin: 0 20px; }
+  .masonry{column-count:2;column-gap:8px}
+  .masonry .item{margin-bottom:8px;border-radius:3px}
+  .stats{grid-template-columns:1fr 1fr}
+  .cf{padding:32px 24px}
+  .cinfo-list{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .foot-bot{flex-direction:column;align-items:flex-start;gap:10px}
+  .lb-close,.lb-prev,.lb-next{width:44px;height:44px}
+  .lb-prev{left:10px}.lb-next{right:10px}.lb-close{top:16px;right:16px}
+}
+@media (max-width:440px){
+  .foot-grid{grid-template-columns:1fr}
+  .rv-summary{flex-direction:column;align-items:flex-start;gap:12px}
+  .rv-summary .big{font-size:52px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Gurjan Interiors",
+  "url": "https://www.gurjaninteriors.in/",
+  "telephone": "+91-95551-00031",
+  "email": "Ayazqureshi3303@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Shop No. 1, Ground Floor, East Point Mall, S.G. Barve Marg, Kurla East",
+    "addressLocality": "Mumbai",
+    "addressRegion": "Maharashtra",
+    "postalCode": "400045",
+    "addressCountry": "IN"
+  }
+}
+</script>
+<script type="text/javascript">
+  var url = window.location.toString();
+  if (url.indexOf("?m=1") !== -1) {
+    var newUrl = url.replace("?m=1", "");
+    window.history.replaceState({}, document.title, newUrl);
+  } else if (url.indexOf("&m=1") !== -1) {
+    var newUrl = url.replace("&m=1", "");
+    window.history.replaceState({}, document.title, newUrl);
+  }
+</script>
+</head>
+<body>
+
+<!-- ————————————————————————————————————————————— PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="pl-inner">
+    <div class="pl-count" id="plCount">00</div>
+    <div class="pl-bar"><span></span></div>
+    <div class="pl-label"><span>Gurjan Interior</span><span>Studio · 2026</span></div>
+  </div>
+</div>
+
+<!-- ————————————————————————————————————————————— NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#home" data-testid="brand-logo">
+      <div class="logo-text">
+        <span class="n">Gurjan Interior</span>
+        <span class="s">Interior Studio · Est. 2002</span>
+      </div>
+    </a>
+    <nav class="nav-menu">
+      <a href="#home"><span class="num">01</span>Home</a>
+      <a href="#about"><span class="num">02</span>About</a>
+      <a href="#services"><span class="num">03</span>Services</a>
+      <a href="#gallery"><span class="num">04</span>Gallery</a>
+      <a href="#reviews"><span class="num">05</span>Reviews</a>
+      <a href="#contact"><span class="num">06</span>Contact</a>
+    </nav>
+    <a href="#contact" class="cta" data-testid="nav-book-cta">Book Consultation <span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square" style="font-size:9px"></i></span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" data-testid="mobile-menu-toggle"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home"><span>Home</span><span class="num">01</span></a>
+  <a href="#about"><span>About</span><span class="num">02</span></a>
+  <a href="#services"><span>Services</span><span class="num">03</span></a>
+  <a href="#gallery"><span>Gallery</span><span class="num">04</span></a>
+  <a href="#reviews"><span>Reviews</span><span class="num">05</span></a>
+  <a href="#contact"><span>Contact</span><span class="num">06</span></a>
+</div>
+
+<!-- ————————————————————————————————————————————— HERO -->
+<section class="hero" id="home">
+  <div class="hero-media" id="heroMedia">
+    <div class="hero-slide active" data-headline='["Spaces that", "feel like <em>you</em>."]' data-sub="Twenty four years of quietly luxurious interiors — designed once, loved for a lifetime.">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=2000&q=80" alt="Warm minimalist living room" /></div>
+    </div>
+    <div class="hero-slide" data-headline='["Kitchens with", "<em>soul</em>, not just storage."]' data-sub="Two-cook layouts, honest materials, drawers that open with intention.">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=80" alt="Modern kitchen with island" /></div>
+    </div>
+    <div class="hero-slide" data-headline='["Offices where", "focus <em>arrives</em>."]' data-sub="Sound-tuned, light-tuned, thought-tuned — spaces engineered for deep work.">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=80" alt="Warm modern office interior" /></div>
+    </div>
+    <div class="hero-slide" data-headline='["Balconies that", "remember <em>you</em>."]' data-sub="Sixty square feet, one lifetime of Sunday mornings.">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80" alt="Balcony with plants and lounge" /></div>
+    </div>
+    <div class="hero-slide" data-headline='["Bedrooms that", "<em>forgive</em> loud days."]' data-sub="Soft light, honest linen, wardrobes that respect your mornings.">
+      <div class="img-wrap"><img src="https://i.ibb.co/SXms8XNC/1000190266.jpg" alt="Serene bedroom with warm light" /></div>
+    </div>
+  </div>
+
+  <!-- decorative floating shape -->
+  <div class="hero-shape" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <defs>
+        <linearGradient id="hs" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fadadd"/>
+          <stop offset="1" stop-color="#fff5e1"/>
+        </linearGradient>
+      </defs>
+      <circle cx="100" cy="100" r="80" fill="url(#hs)"/>
+      <path id="hsPath" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0" fill="none"/>
+      <text font-family="JetBrains Mono, monospace" font-size="9" fill="#141412" letter-spacing="4">
+        <textPath href="#hsPath">Gurjan Interior · INTERIOR STUDIO · SINCE 2002 · MADE IN INDIA · </textPath>
+      </text>
+    </svg>
+  </div>
+
+  <div class="hero-rail" id="heroRail" role="tablist"></div>
+
+  <div class="hero-meta">
+    <div><span>28.9784° N</span></div>
+    <div><span>77.7167° E</span></div>
+    <div><span>India</span></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow eyebrow"><span class="dot"></span>Chapter 01 — Home</div>
+    <h1 class="hero-title" id="heroTitle">
+      <span class="line"><span style="--d:.15s">Spaces that</span></span>
+      <span class="line"><span style="--d:.35s">feel like <em>you</em>.</span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-sub" id="heroSub">Twenty four years of quietly luxurious interiors — designed once, loved for a lifetime.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary" data-testid="hero-quote-btn">Get free quote <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+        <a href="#gallery" class="btn-ghost">View gallery</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll"><span class="line"></span> Scroll · discover</div>
+</section>
+
+<!-- ————————————————————————————————————————————— MARQUEE -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Timeless <em>interiors</em><i class="dot"></i>Kitchens<i class="dot"></i>Offices<i class="dot"></i><em>Balconies</em><i class="dot"></i>Full homes<i class="dot"></i>Design that <em>listens</em><i class="dot"></i></span>
+    <span>Timeless <em>interiors</em><i class="dot"></i>Kitchens<i class="dot"></i>Offices<i class="dot"></i><em>Balconies</em><i class="dot"></i>Full homes<i class="dot"></i>Design that <em>listens</em><i class="dot"></i></span>
+  </div>
+</section>
+
+<!-- ————————————————————————————————————————————— ABOUT -->
+<section class="chapter-head wrap" id="about">
+  <div class="row">
+    <div>
+      <div class="chapter-num reveal">Chapter 02 <em>— About</em></div>
+      <h2 class="chapter-title">
+        <span class="mask-line"><span style="--d:.05s">The studio behind</span></span>
+        <span class="mask-line"><span style="--d:.18s">the <em>quiet</em> homes.</span></span>
+      </h2>
+    </div>
+    <div class="tag reveal reveal-2">Est. 2002 · 1000+ projects</div>
+  </div>
+</section>
+
+<section class="about wrap">
+  <div class="about-grid">
+    <div class="portrait-col reveal reveal-slow" style="display: flex; align-items: center; justify-content: space-between;">
+      <div class="decor-left" style="flex: 1; display: flex; justify-content: center; align-items: center; opacity: 0.6;">
+        <svg viewBox="0 0 64 64" width="70" height="70" fill="none" stroke="var(--pink-deep)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40v8M56 40v8M4 32h56v8H4zM12 32v-8c0-4 4-8 8-8h24c4 0 8 4 8 8v8M24 24v8M40 24v8M32 16v16"/></svg>
+      </div>
+      <div class="portrait" style="width: 55%; flex: 0 0 55%; max-width: 280px; margin: 0 auto;">
+        <img src="https://i.ibb.co/1Y2vWPFf/IMG-20260802-124907.jpg" alt="Portrait of Gurjan Interior" />
+        <div class="portrait-cap"><span></span><span>#</span></div>
+      </div>
+      <div class="decor-right" style="flex: 1; display: flex; justify-content: center; align-items: center; opacity: 0.6;">
+        <svg viewBox="0 0 64 64" width="70" height="70" fill="none" stroke="var(--yellow-deep)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M26 56h12M32 56V36M32 36c-8 0-14-6-14-14s14-14 14-14 14 6 14 14-6 14-14 14zM32 8c-2-4-6-4-6-4s4 4 6 4 6-4 6-4-4 4-6 4z"/></svg>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <div class="eyebrow reveal"><span class="dot"></span>A note from Owner</div>
+      <p class="lead reveal reveal-1">
+        <span class="mask-line"><span>We don't design rooms — We design</span></span>
+        <span class="mask-line"><span style="--d:.1s">the <em>silence between them</em>.</span></span>
+        <span class="mask-line"><span style="--d:.2s">The pause where a home</span></span>
+        <span class="mask-line"><span style="--d:.3s">finally sounds like you.</span></span>
+      </p>
+      <p class="about-p reveal reveal-2">Interior design is more than choosing colors, furniture, or finishes. It's about creating spaces that balance aesthetics, functionality, and comfort to support the way people live and work.
+
+Whether it's a home, apartment, office, retail space, modular kitchen, bedroom, living room, or balcony, thoughtful planning and attention to detail can transform any environment into a place that feels welcoming, practical, and timeless. From space planning and material selection to lighting, storage, and final styling, every element plays a role in creating interiors that are both beautiful and purposeful.</p>
+      <video src="https://d3pc8mc492u0e.cloudfront.net/intro-vdo.mp4" autoplay muted loop playsinline class="reveal reveal-3" style="width: 100%; max-width: 56ch; border-radius: 6px; margin-top: 40px; box-shadow: var(--shadow-md);"></video>
+      <p class="about-p reveal reveal-3">A well-designed space doesn't just look impressive—it improves everyday experiences, adds long-term value, and reflects the personality and needs of those who use it.</p>
+      <img src="https://i.ibb.co/N6kzyX7q/Picsart-26-07-30-15-28-56-838.jpg" alt="Team Member" style="width: 48%; display: inline-block; border-radius: 6px; margin-top: 40px; box-shadow: var(--shadow-md);"><img src="https://i.ibb.co/kVbtjtq2/1000190956-1.jpg" alt="Team Member" style="width: 48%; display: inline-block; border-radius: 6px; margin-top: 40px; margin-left: 3%; box-shadow: var(--shadow-md);">
+      <p class="about-p reveal reveal-4">Our dedicated team of specialized interior architects and designers bring decades of combined industry experience to every project. We work closely alongside you to ensure your unique vision is expertly realized, blending innovative techniques with timeless craftsmanship.</p>
+
+      <div class="stats reveal reveal-4">
+        <div class="stat"><div class="n"><em>24</em>+</div><div class="l">Years of practice</div></div>
+        <div class="stat"><div class="n">1000<em>+</em></div><div class="l">Projects delivered</div></div>
+        <div class="stat"><div class="n">45<em>/45</em></div><div class="l">5★ reviews</div></div>
+      </div>
+
+      <div class="signature reveal">
+        <svg viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 44 C 22 8, 40 8, 44 40 C 46 52, 60 52, 66 30 C 72 12, 84 14, 82 42 M 92 30 C 108 18, 118 34, 106 44 C 96 52, 116 50, 128 34 C 138 20, 148 26, 144 40 C 142 50, 156 50, 168 34 C 178 20, 194 24, 198 42" fill="none" stroke="#141412" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="who">Gurjan Interior</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ————————————————————————————————————————————— SERVICES -->
+<section class="chapter-head wrap" id="services">
+  <div class="row">
+    <div>
+      <div class="chapter-num reveal">Chapter 03 <em>— Services</em></div>
+      <h2 class="chapter-title"><span class="mask-line"><span>Four rooms.</span></span><span class="mask-line"><span style="--d:.15s">One <em>studio</em>.</span></span></h2>
+    </div>
+    <p class="p reveal reveal-2" style="max-width:36ch">Every project begins with the same question: <em>how do you actually want to live in this space?</em> The answer shapes everything else.</p>
+  </div>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <div class="svc-num">— 01</div>
+        <div class="svc-icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="20" width="48" height="32" rx="2"/><path d="M8 32h48M20 20v-6M44 20v-6M20 42h6M38 42h6"/><circle cx="16" cy="27" r="1.5" fill="currentColor"/></svg></div>
+        <h4>Kitchen Design</h4>
+        <div class="svc-line"></div>
+        <p class="svc-p">Modular layouts sculpted around how you cook. Marble that forgives, drawers that whisper, pantries that end takeaway habits.</p>
+        <a href="#contact" class="svc-more">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="svc reveal reveal-1">
+        <div class="svc-num">— 02</div>
+        <div class="svc-icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="48" height="30" rx="2"/><path d="M18 44v10M46 44v10M12 54h40M20 22h8M20 30h20M20 38h14"/></svg></div>
+        <h4>Office Interiors</h4>
+        <div class="svc-line"></div>
+        <p class="svc-p">Studios and headquarters where candidates say yes faster and clients pitch you instead. Focus, light, acoustics — engineered.</p>
+        <a href="#contact" class="svc-more">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="svc reveal reveal-2">
+        <div class="svc-num">— 03</div>
+        <div class="svc-icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54h48M12 54V28l8-6h24l8 6v26"/><path d="M22 54V40h8v14M38 54V40h6v14M30 22V10"/><path d="M22 12c4 0 6 4 8 4M38 12c-4 0-6 4-8 4"/></svg></div>
+        <h4>Balcony Makeover</h4>
+        <div class="svc-line"></div>
+        <p class="svc-p">Sixty forgotten square feet, one unforgettable Sunday morning. Herb gardens, reading nooks, honest weather-worn textures.</p>
+        <a href="#contact" class="svc-more">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="svc reveal reveal-3">
+        <div class="svc-num">— 04</div>
+        <div class="svc-icon"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 54h52M10 54V30l22-16 22 16v24"/><rect x="26" y="38" width="12" height="16"/><path d="M18 40h4M42 40h4M18 46h4M42 46h4"/></svg></div>
+        <h4>Full Home Styling</h4>
+        <div class="svc-line"></div>
+        <p class="svc-p">Turnkey homes that feel finished the day you move in, and inevitable a decade later. Not a house — a slower version of you.</p>
+        <a href="#contact" class="svc-more">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="company-carousel" aria-hidden="true">
+    <div class="eyebrow" style="text-align: center; margin-bottom: 32px; color: var(--mute);">Trusted by Leading Brands, Businesses, and Organizations Around the World</div>
+    <div class="company-carousel-track">
+      <!-- 1st SET OF 7 LOGOS -->
+      <img src="https://i.ibb.co/nNts0pVp/tcs-light-logo-1.webp" alt="TCS">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg" alt="Infosys">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Wipro_Primary_Logo_Color_RGB.svg" alt="Wipro">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/HDFC_Bank_Logo.svg" alt="HDFC Bank">
+      <img src="https://i.ibb.co/MyWJHQvF/lt.jpg" alt="Larsen & Toubro">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/ICICI_Bank_Logo.svg" alt="ICICI Bank">
+      <img src="https://i.ibb.co/BHqjFPCS/maruti-logo.webp" alt="Maruti Suzuki">
+      <img src="https://i.ibb.co/wHjGGQB/74db485f34d83aaea889f98a202b8e11.jpg" alt="Radision">
+      <img src="https://i.ibb.co/tp5x75Yh/9e5a88413b5ec55ad0b87dacc20df0b3.jpg" alt="marriot">
+      <img src="https://i.ibb.co/GfH4GrkC/Park-Hotels-Resorts-Logo-wine.jpg" alt="the park hotel">
+      <img src="https://i.ibb.co/4R2mt361/kisspng-hyatt-regency-albuquerque-hyatt-regency-houston-in-5b079a6a70cff2-8170995515272249384621.webp" alt="hyyat regency">
+      <img src="https://i.ibb.co/DfWk5rfP/taj-palace-hotel-logo-png-seeklogo-135401.png" alt="taj hotel">
+      <img src="https://i.ibb.co/VczDW5t4/561-5617279-westin-hotels-resorts-logo-westin-hotel-logo-png.jpg" alt="westin hotel">
+      <img src="https://i.ibb.co/Q3NV3YcN/Leela-Slides-06.png" alt="leela hotel">
+      <img src="https://i.ibb.co/7tsDLn0K/aazko8yyj.webp" alt="TCS">
+      <img src="https://i.ibb.co/JwrTrj7B/kisspng-logo-hotel-novotel-le-mans-hotel-novotel-le-mans-h-novotel-logo-free-vector-download-freelog.webp" alt="Infosys">
+      <img src="https://i.ibb.co/bg2StyDs/avgifcvq8.webp" alt="Wipro">
+      <img src="https://i.ibb.co/KcJS2qNq/kisspng-four-seasons-hotels-and-resorts-four-seasons-hotel-5add394259e2d3-0145814615244475543682.webp" alt="HDFC Bank">
+      <img src="https://i.ibb.co/nM8mSf9v/avdhw6d5n.webp" alt="Larsen & Toubro">
+      <img src="https://i.ibb.co/msqZMbP/Pngtree-receptionist-bell-hotel-logo-design-5294385.png" alt="ICICI Bank">
+      <img src="https://i.ibb.co/KzpS05Ch/aa6ny5m5q.webp" alt="Maruti Suzuki">
+      <img src="https://i.ibb.co/MDfrd1df/kisspng-rixos-hotels-rixos-the-palm-dubai-business-resort-finding-elite-5b34fd6e325162-5785607815301.webp" alt="TCS">
+      <img src="https://i.ibb.co/h3MQVrr/kisspng-sofitel-london-st-james-sofitel-hotel-collins-pl-5b0f93a4aa7492-8151908415277474926982.webp" alt="Infosys">
+      <img src="https://i.ibb.co/5HG60Y7/avo5hnwl6.webp" alt="Wipro">
+
+      <!-- 2nd DUPLICATE SET OF 7 LOGOS FOR INFINITE SCROLL -->
+      <img src="https://i.ibb.co/nNts0pVp/tcs-light-logo-1.webp" alt="TCS">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg" alt="Infosys">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Wipro_Primary_Logo_Color_RGB.svg" alt="Wipro">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/HDFC_Bank_Logo.svg" alt="HDFC Bank">
+      <img src="https://i.ibb.co/MyWJHQvF/lt.jpg" alt="Larsen & Toubro">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/ICICI_Bank_Logo.svg" alt="ICICI Bank">
+      <img src="https://i.ibb.co/BHqjFPCS/maruti-logo.webp" alt="Maruti Suzuki">
+      <img src="https://i.ibb.co/wHjGGQB/74db485f34d83aaea889f98a202b8e11.jpg" alt="Radision">
+      <img src="https://i.ibb.co/tp5x75Yh/9e5a88413b5ec55ad0b87dacc20df0b3.jpg" alt="marriot">
+      <img src="https://i.ibb.co/GfH4GrkC/Park-Hotels-Resorts-Logo-wine.jpg" alt="the park hotel">
+      <img src="https://i.ibb.co/4R2mt361/kisspng-hyatt-regency-albuquerque-hyatt-regency-houston-in-5b079a6a70cff2-8170995515272249384621.webp" alt="hyyat regency">
+      <img src="https://i.ibb.co/DfWk5rfP/taj-palace-hotel-logo-png-seeklogo-135401.png" alt="taj hotel">
+      <img src="https://i.ibb.co/VczDW5t4/561-5617279-westin-hotels-resorts-logo-westin-hotel-logo-png.jpg" alt="westin hotel">
+      <img src="https://i.ibb.co/Q3NV3YcN/Leela-Slides-06.png" alt="leela hotel">
+      <img src="https://i.ibb.co/7tsDLn0K/aazko8yyj.webp" alt="TCS">
+      <img src="https://i.ibb.co/JwrTrj7B/kisspng-logo-hotel-novotel-le-mans-hotel-novotel-le-mans-h-novotel-logo-free-vector-download-freelog.webp" alt="Infosys">
+      <img src="https://i.ibb.co/bg2StyDs/avgifcvq8.webp" alt="Wipro">
+      <img src="https://i.ibb.co/KcJS2qNq/kisspng-four-seasons-hotels-and-resorts-four-seasons-hotel-5add394259e2d3-0145814615244475543682.webp" alt="HDFC Bank">
+      <img src="https://i.ibb.co/nM8mSf9v/avdhw6d5n.webp" alt="Larsen & Toubro">
+      <img src="https://i.ibb.co/msqZMbP/Pngtree-receptionist-bell-hotel-logo-design-5294385.png" alt="ICICI Bank">
+      <img src="https://i.ibb.co/KzpS05Ch/aa6ny5m5q.webp" alt="Maruti Suzuki">
+      <img src="https://i.ibb.co/MDfrd1df/kisspng-rixos-hotels-rixos-the-palm-dubai-business-resort-finding-elite-5b34fd6e325162-5785607815301.webp" alt="TCS">
+      <img src="https://i.ibb.co/h3MQVrr/kisspng-sofitel-london-st-james-sofitel-hotel-collins-pl-5b0f93a4aa7492-8151908415277474926982.webp" alt="Infosys">
+      <img src="https://i.ibb.co/5HG60Y7/avo5hnwl6.webp" alt="Wipro">
+    </div>
+  </div>
+</section>
+
+<!-- ————————————————————————————————————————————— GALLERY -->
+<section class="chapter-head wrap" id="gallery">
+  <div class="row">
+    <div>
+      <div class="chapter-num reveal">Chapter 04 <em>— Gallery</em></div>
+      <h2 class="chapter-title"><span class="mask-line"><span>Fifteen rooms.</span></span><span class="mask-line"><span style="--d:.15s">One <em>philosophy</em>.</span></span></h2>
+      <video src="https://d3pc8mc492u0e.cloudfront.net/shaswat.mp4" autoplay muted loop playsinline class="reveal reveal-3" style="width: 100%; max-width: 56ch; border-radius: 6px; margin-top: 40px; box-shadow: var(--shadow-md);"></video>
+    </div>
+    <p class="p reveal reveal-2" style="max-width:36ch">A curated set from the last twenty-four months. Click any image to enter.</p>
+  </div>
+</section>
+
+<section class="gallery wrap">
+  <div class="gal-filter reveal" id="galFilter">
+    <button class="active" data-f="all">All <span class="c" data-c="all">16</span></button>
+    <button data-f="kitchen">Kitchen <span class="c" data-c="kitchen">4</span></button>
+    <button data-f="office">Office <span class="c" data-c="office">4</span></button>
+    <button data-f="balcony">Balcony <span class="c" data-c="balcony">4</span></button>
+    <button data-f="bedroom">Bedroom <span class="c" data-c="bedroom">4</span></button>
+  </div>
+  <div class="masonry" id="masonry" data-testid="gallery-grid">
+    <div class="item" data-cat="kitchen" data-title="Marble Island, Gurgaon"><img loading="lazy" src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80" alt="Marble island kitchen"><div class="meta"><span class="t">Marble Island</span><span class="k">Kitchen · 2025</span></div></div>
+    <div class="item" data-cat="office" data-title="Warm HQ, Delhi"><img loading="lazy" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Warm HQ office"><div class="meta"><span class="t">Warm HQ</span><span class="k">Office · 2025</span></div></div>
+    <div class="item" data-cat="balcony" data-title="Sunday Balcony, Noida"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Sunday balcony"><div class="meta"><span class="t">Sunday Balcony</span><span class="k">Balcony · 2024</span></div></div>
+    <div class="item" data-cat="bedroom" data-title="Linen Bedroom, Ghaziabad"><img loading="lazy" src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=1160&auto=format&fit=crop&ixlib=rb-4.1.0&ixid" alt="Linen bedroom"><div class="meta"><span class="t">Linen Bedroom</span><span class="k">Bedroom · 2025</span></div></div>
+    <div class="item" data-cat="kitchen" data-title="White decorative Kitchen, Bangalore"><img loading="lazy" src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGtpdGNoZW58ZW58MHx8MHx8fDA%3D" alt="Two-cook kitchen"><div class="meta"><span class="t">White decorative Kitchen</span><span class="k">Kitchen · 2024</span></div></div>
+    <div class="item" data-cat="office" data-title="Focus Studio, Noida"><img loading="lazy" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Focus studio"><div class="meta"><span class="t">Focus Studio</span><span class="k">Office · 2024</span></div></div>
+    <div class="item" data-cat="balcony" data-title="Herb Balcony, Delhi"><img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Herb balcony"><div class="meta"><span class="t">Herb Balcony</span><span class="k">Balcony · 2025</span></div></div>
+    <div class="item" data-cat="bedroom" data-title="Poetic Bedroom, Gurgaon"><img loading="lazy" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Poetic bedroom"><div class="meta"><span class="t">Poetic Bedroom</span><span class="k">Bedroom · 2024</span></div></div>
+    <div class="item" data-cat="kitchen" data-title="Pantry that ended takeout"><img loading="lazy" src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid" alt="Modern pantry"><div class="meta"><span class="t">Pantry First</span><span class="k">Kitchen · 2024</span></div></div>
+    <div class="item" data-cat="office" data-title="Sound-tuned Studio"><img loading="lazy" src="https://images.unsplash.com/photo-1603621408626-dc1fb97dbbc2?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid" alt="Sound-tuned studio"><div class="meta"><span class="t">Sound-tuned Studio</span><span class="k">Office · 2023</span></div></div>
+    <div class="item" data-cat="balcony" data-title="Rain Balcony, Bangalore"><img loading="lazy" src="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=900&q=80" alt="Rain balcony"><div class="meta"><span class="t">Rain Balcony</span><span class="k">Balcony · 2024</span></div></div>
+    <div class="item" data-cat="bedroom" data-title="Wardrobe Morning"><img loading="lazy" src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80" alt="Wardrobe bedroom"><div class="meta"><span class="t">Wardrobe Morning</span><span class="k">Bedroom · 2023</span></div></div>
+    <div class="item" data-cat="kitchen" data-title="Emotional Center"><img loading="lazy" src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=80" alt="Emotional kitchen island"><div class="meta"><span class="t">Emotional Center</span><span class="k">Kitchen · 2025</span></div></div>
+    <div class="item" data-cat="office" data-title="Retention Room"><img loading="lazy" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Retention office"><div class="meta"><span class="t">Retention Room</span><span class="k">Office · 2025</span></div></div>
+    <div class="item" data-cat="balcony" data-title="Proposal Balcony"><img loading="lazy" src="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=900&q=80" alt="Proposal balcony"><div class="meta"><span class="t">Proposal Balcony</span><span class="k">Balcony · 2023</span></div></div>
+    <div class="item" data-cat="bedroom" data-title="Hotel-Suite Calm"><img loading="lazy" src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1200&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid" alt="Hotel-suite bedroom"><div class="meta"><span class="t">Hotel-Suite Calm</span><span class="k">Bedroom · 2025</span></div></div>
+  </div>
+</section>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+  <img id="lbImg" src="" alt=""/>
+  <button class="lb-next" id="lbNext" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<!-- ————————————————————————————————————————————— REVIEWS -->
+<section class="chapter-head wrap" id="reviews">
+  <div class="row">
+    <div>
+      <div class="chapter-num reveal">Chapter 05 <em>— Love from clients</em></div>
+      <h2 class="chapter-title"><span class="mask-line"><span>Forty-five</span></span><span class="mask-line"><span style="--d:.12s">love <em>letters</em>.</span></span></h2>
+      <img src="https://i.ibb.co/pBgpB7Pc/Picsart-26-07-28-04-03-22-656.jpg" alt="Happy Homes" style="max-width: 100%; height: auto; margin-top: 24px; border-radius: 8px;">
+    </div>
+    <div class="rv-summary reveal reveal-2">
+      <div class="big"><em>5.0</em></div>
+      <div class="txt">
+        <div class="stars">★★★★★</div>
+        <div class="lbl">45 verified reviews · 2002 — 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="rv-carousel-wrap">
+      <div class="rv-grid" id="rvGrid" data-testid="reviews-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ————————————————————————————————————————————— CONTACT -->
+<section class="chapter-head wrap" id="contact">
+  <div class="row">
+    <div>
+      <div class="chapter-num reveal">Chapter 06 <em>— Say hello</em></div>
+      <h2 class="chapter-title"><span class="mask-line"><span>Tell us about</span></span><span class="mask-line"><span style="--d:.12s">your <em>space</em>.</span></span></h2>
+    </div>
+    <p class="p reveal reveal-2" style="max-width:38ch">A short note is enough. Our Team personally replies to every enquiry — usually within a day.</p>
+  </div>
+</section>
+
+<section class="contact wrap">
+  <div class="contact-grid">
+    <form class="cf reveal" onsubmit="return sendMsg(event)" data-testid="contact-form">
+      <h3>Let's <em>begin</em>.</h3>
+      <p class="sub">Share a little about your home, office, or the room that's been on your mind.</p>
+      <div class="field"><input type="text" id="fName" required data-testid="contact-name" /><label for="fName">Your name</label></div>
+      <div class="field"><input type="email" id="fEmail" required data-testid="contact-email" /><label for="fEmail">Email</label></div>
+      <div class="field"><input type="text" id="fPhone" data-testid="contact-phone" /><label for="fPhone">Phone (optional)</label></div>
+      <div class="field"><textarea id="fMsg" rows="3" required data-testid="contact-message"></textarea><label for="fMsg">Tell us about your space</label><img src="https://i.ibb.co/MDXhmmBp/1000190952.png" alt="Our Team" style="width: 100%; border-radius: 6px; margin-top: 24px; box-shadow: var(--shadow-sm); display: block;"></div>
+      <button type="submit" class="cf-submit" data-testid="contact-submit">Send message <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></button>
+      <div class="cf-toast" id="cfToast">Thank you — Our team will personally reply within a day.</div>
+    </form>
+
+    <div class="cinfo reveal reveal-2">
+      <div class="cinfo-list">
+        <div class="cinfo-block">
+          <div class="lbl"><i class="fa-solid fa-phone" style="margin-right:6px"></i> Call</div>
+          <div class="val"><a href="tel:+919555100031">+91 95551 00031</a></div>
+        </div>
+        <div class="cinfo-block">
+          <div class="lbl"><i class="fa-solid fa-envelope" style="margin-right:6px"></i> Email</div>
+          <div class="val"><a href="mailto:gurjaninterior1@gmail.com">gurjaninterior1@<br/>gmail.com</a></div>
+        </div>
+      </div>
+      <div class="cinfo-block">
+        <div class="lbl"><i class="fa-solid fa-location-dot" style="margin-right:6px"></i> Studio</div>
+        <div class="val">Shop No. 1, Ground Floor, East Point Mall, S.G. Barve Marg<br/>Kurla East, Mumbai, Maharashtra – 400045, India.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ————————————————————————————————————————————— FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="huge reveal reveal-slow"><span class="mask-line"><span>Design once.</span></span><span class="mask-line"><span style="--d:.15s">Love it <em>forever</em>.</span></span></div>
+
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <p>Gurjan Interior creates thoughtfully designed interiors for homes, offices, and commercial spaces, with a focus on timeless aesthetics and everyday functionality.</p>
+        <div class="foot-social" data-testid="social-links">
+          <a href="https://www.linkedin.com/in/ayaz-qureshi-2b5b6a25a" aria-label="Linkedin"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://wa.me/919555100031" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Navigate</h5>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h5>Services</h5>
+        <a href="#services">Kitchen Design</a>
+        <a href="#services">Office Interiors</a>
+        <a href="#services">Balcony Makeover</a>
+        <a href="#services">Full Home Styling</a>
+      </div>
+      <div class="foot-col">
+        <h5>Say hello</h5>
+        <a href="tel:+919555100031">+91 95551 00031</a>
+        <a href="mailto:gurjaninterior1@gmail.com">gurjaninterior1@gmail.com</a>
+        <a href="#contact">Shop No. 1, Ground Floor, East Point Mall, S.G. Barve Marg Kurla East, Mumbai, Maharashtra – 400045, India.</a>
+      </div>
+    </div>
+
+    <div class="foot-bot">
+      <span>© 2026 Gurjan Interior · All rights reserved</span>
+      <span>Designed & built with quiet care</span>
+      <span>v · 2026.01</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="Back to top" data-testid="back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ————————————————————————————————————————————— LIBS -->
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script>
+/* ————— REVIEWS DATA (45) ————— */
+const REVIEWS = [
+  ["Abhijit Banerjee","Kitchen","As someone who loves cooking, this modular kitchen is a dream come true. The layout is incredibly efficient, and the soft-close cabinets are a joy to use.",1],
+  ["Rakesh Jhaveri","Office","Working from home feels like a luxury now. They designed a sleek, modern home office that keeps me motivated and clutter-free all day.",2],
+  ["Ananya Iyer","Full Home","Honestly, we had no idea how to style a 3BHK without making it look cluttered. They took over and turned it into a warm, cohesive masterpiece. Every room tells a story.",3],
+  ["Vikram Parekh","Balcony","Our balcony went from a dusty storage spot to our absolute favorite corner of the house. The vertical garden and cozy seating are just perfect for morning tea.",4],
+  ["Sneha Kapoor","Bedroom","I sleep better in a room designed by someone who actually listens.",5],
+  ["Aarav Gupta","Kitchen","Modular, elegant, and impossibly practical. My mother finally approves.",6],
+  ["Isha Malhotra","Office","The background they created for my Zoom calls is so professional! I get compliments from my corporate clients all the time. Absolutely worth it.",7],
+  ["Kabir Patil","Full Home","Designing a home with two toddlers is tough, but they balanced aesthetics and safety perfectly. Durable fabrics, hidden storage, and an absolutely stunning look.",8],
+  ["Meera Rao","Balcony","They created a magical, boho-chic sanctuary out of my tiny balcony. The warm fairy lights, custom wooden flooring, and swing are pure bliss.",9],
+  ["Rajendra Bhosale","Bedroom","Warm, poetic, deeply personal. Nothing feels bought.",10],
+  ["Riya Chatterjee","Kitchen","They completely transformed our cramped, dark kitchen into a bright, open, and airy space. The parallel counter setup they recommended is a game-changer.",11],
+  ["Aditya Nair","Office","Sophisticated without being cold. A rare balance.",12],
+  ["Nisha Reddy","Full Home","From 3D renders to the final handover, the transition was so smooth. They actually respected our budget while delivering a super premium feel. Best decision ever!",13],
+  ["Sharad Kulkarni","Balcony","I wanted a sleek, modern balcony bar and they delivered exactly that! It's now the ultimate weekend hangout spot for our friends.",14],
+  ["Tanya Aggarwal","Bedroom","A soft, forgiving room after loud days.",15],
+  ["Sameer Khanna","Kitchen","Every drawer opens with intention. Detail obsessed.",16],
+  ["Pooja Desai","Office","Investors take us seriously now. Design matters.",17],
+  ["Ritvik Sen","Full Home","It’s the little things for me—the seamless transitions between rooms, the custom partitions, and the accent walls. They don't just design; they curate experiences.",18],
+  ["Kritika Bansal","Balcony","They really know how to make the most of small spaces. The folding table and smart planter setup they did for our apartment balcony is pure genius.",19],
+  ["Devendra Rathore","Bedroom","I'm obsessed with how they handled the lighting in our master bedroom. It goes from bright and functional to cozy and romantic with just one click.",20],
+  ["Simran Bhalla","Kitchen","The pantry alone changed my week. Fewer takeaways, more joy.",21],
+  ["Harshita Jain","Office","Onboarding candidates say yes faster in this space.",22],
+  ["Nikhil Saxena","Full Home","I’ve heard nightmare stories about interior timelines, but these guys delivered ahead of schedule! The craftsmanship is top-tier and my house finally feels like home.",23],
+  ["Ekta Menon","Balcony","We requested a low-maintenance balcony garden, and they delivered a gorgeous green oasis that is so easy to keep up with. Absolutely love the vibes!",24],
+  ["Raghav Mishra","Bedroom","Lighting alone deserves an award.",25],
+  ["Ayesha Kumar","Kitchen","I was worried about kitchen storage, but they designed customized pantry pull-outs and corner units that utilize every single inch of space.",26],
+  ["Manav Trivedi","Office","Sound-tuned, light-tuned, thought-tuned. A machine for focus.",27],
+  ["Deepika Chawla","Full Home","Our friends assume it's a magazine set. It's just home.",28],
+  ["Karan Wadhwa","Balcony","I proposed here. Enough said.",29],
+  ["Suhani Grover","Bedroom","I finally have a wardrobe that respects my mornings.",30],
+  ["Ansh Kohli","Kitchen","Two-cook layout. Marriage saved.",31],
+  ["Aparna Balan","Office","Every meeting room has a personality. Nothing feels corporate.",32],
+  ["Rehan Ahmed","Full Home","They literally turned my Pinterest board into reality. Actually, scratch that—it looks even better than my Pinterest board! Every single corner is Instagram-worthy.",33],
+  ["Zoya Fernandes","Balcony","Rain smells better from this balcony now.",34],
+  ["Ishaan Dutta","Bedroom","I wake up smiling. I did not before.",35],
+  ["Vandana Pillai","Kitchen","Marble that doesn't stain, storage that doesn't shout. Perfect.",36],
+  ["Aakash Suri","Office","Very ergonomic and stylish. The choice of colors keeps me calm during stressful workdays. They really think about the psychological impact of design.",37],
+  ["Pranathi Naidu","Full Home","He designed for the family we're becoming, not just the one we are.",38],
+  ["Utkarsh Modi","Balcony","Best money I've spent on five percent of my square footage.",39],
+  ["Kavya Anand","Bedroom","Every fabric was chosen like a love letter.",40],
+  ["Nachiket Deshmukh","Kitchen","The island became the emotional center of our home.",41],
+  ["Ira Bakshi","Office","Clients pitch us instead of the other way around.",42],
+  ["Faizan Sheikh","Full Home","We absolutely love how our home turned out. Every room feels warm and well planned.",43],
+  ["Divya Ramanathan","Balcony","I built the swing dream I had at twelve. He built it better.",44],
+  ["Chirag Malik","Bedroom","My bedroom feels like a five-star hotel suite now! The customized headboard, the warm hidden lighting, and the overall color palette are so incredibly soothing.",45]
+];
+
+(function renderReviews(){
+  const grid=document.getElementById('rvGrid');
+  const html=REVIEWS.map(([n,p,q,i])=>{
+    const num=String(i).padStart(2,'0');
+    return `<article class="rv reveal" data-testid="review-${i}">
+      <div class="rv-top"><span class="rv-num">— ${num} / 45</span><span class="rv-stars">★★★★★</span></div>
+      <p class="rv-quote">${q}</p>
+      <div class="rv-who"><div><div class="nm">${n}</div><div class="pj">${p} · Project ${num}</div></div></div>
+    </article>`;
+  }).join('');
+  grid.innerHTML=html;
+
+  let currentIdx = 0;
+  setInterval(() => {
+    currentIdx = (currentIdx + 1) % REVIEWS.length;
+    grid.style.transform = `translateX(-${currentIdx * 100}%)`;
+  }, 4000);
+})();
+
+/* ————— PRELOADER ————— */
+(function preload(){
+  const el=document.getElementById('plCount');
+  const pre=document.getElementById('preloader');
+  let n=0;
+  const t=setInterval(()=>{
+    n=Math.min(100,n+Math.ceil(Math.random()*7)+2);
+    el.textContent=String(n).padStart(2,'0');
+    if(n>=100){
+      clearInterval(t);
+      setTimeout(()=>{pre.classList.add('done');document.body.style.overflow='';triggerHeroIntro();},400);
+    }
+  },60);
+  document.body.style.overflow='hidden';
+})();
+
+/* ————— LENIS SMOOTH SCROLL ————— */
+let lenis;
+if(window.Lenis){
+  lenis=new Lenis({duration:1.15,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true,touchMultiplier:1.4});
+  function raf(t){lenis.raf(t);requestAnimationFrame(raf)} requestAnimationFrame(raf);
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+    const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;
+    e.preventDefault();lenis.scrollTo(t,{offset:-40,duration:1.4});
+    document.getElementById('mobileMenu').classList.remove('open');document.getElementById('hamburger').classList.remove('open');
+  }));
+  if(window.gsap && window.ScrollTrigger){
+    gsap.registerPlugin(ScrollTrigger);
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(t=>lenis.raf(t*1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+}
+
+/* ————— NAV SOLIDIFY ————— */
+const nav=document.getElementById('nav');
+const onScroll=()=>{
+  const y=window.scrollY||document.documentElement.scrollTop;
+  nav.classList.toggle('solid',y>40);
+  document.getElementById('topBtn').classList.toggle('show',y>600);
+};
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ————— MOBILE MENU ————— */
+const hb=document.getElementById('hamburger');
+hb.addEventListener('click',()=>{hb.classList.toggle('open');document.getElementById('mobileMenu').classList.toggle('open')});
+
+/* ————— REVEALS (IntersectionObserver + GSAP) ————— */
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal, .mask-line').forEach(el=>io.observe(el));
+
+if(window.gsap && window.ScrollTrigger){
+  // hero parallax
+  gsap.to('#heroMedia',{yPercent:18,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero-shape',{yPercent:-40,rotation:60,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero-content',{yPercent:-14,opacity:.4,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
+}
+
+/* ————— HERO SLIDER ————— */
+const slides=[...document.querySelectorAll('.hero-slide')];
+const rail=document.getElementById('heroRail');
+slides.forEach((_,i)=>{const b=document.createElement('button');b.className='hero-dot'+(i===0?' active':'');b.dataset.i=String(i+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');b.innerHTML='<i></i>';b.addEventListener('click',()=>go(i,true));rail.appendChild(b)});
+let idx=0,timer=null;
+const heroTitle=document.getElementById('heroTitle');
+const heroSub=document.getElementById('heroSub');
+function setHeroContent(i){
+  const s=slides[i];
+  const [l1,l2]=JSON.parse(s.dataset.headline);
+  heroTitle.innerHTML=`<span class="line"><span style="--d:.1s">${l1}</span></span><span class="line"><span style="--d:.28s">${l2}</span></span>`;
+  requestAnimationFrame(()=>{heroTitle.querySelectorAll('.line span').forEach(sp=>{sp.style.transform='translateY(0)'})});
+  heroSub.textContent=s.dataset.sub;
+}
+function go(i,user){
+  slides[idx].classList.remove('active');
+  idx=(i+slides.length)%slides.length;
+  slides[idx].classList.add('active');
+  document.querySelectorAll('.hero-dot').forEach((d,k)=>d.classList.toggle('active',k===idx));
+  setHeroContent(idx);
+  if(user){clearInterval(timer);timer=setInterval(()=>go(idx+1),6800)}
+}
+function triggerHeroIntro(){
+  // masked reveal for hero title lines
+  heroTitle.querySelectorAll('.line span').forEach(sp=>{sp.style.transform='translateY(0)'});
+  timer=setInterval(()=>go(idx+1),6800);
+}
+// swipe
+let sx=0;
+document.getElementById('heroMedia').addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+document.getElementById('heroMedia').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)go(idx+(dx<0?1:-1),true)});
+
+/* ————— GALLERY FILTER ————— */
+const galBtns=document.querySelectorAll('#galFilter button');
+const items=[...document.querySelectorAll('#masonry .item')];
+galBtns.forEach(b=>b.addEventListener('click',()=>{
+  galBtns.forEach(x=>x.classList.remove('active'));b.classList.add('active');
+  const f=b.dataset.f;
+  items.forEach(it=>{
+    const show=f==='all'||it.dataset.cat===f;
+    it.classList.toggle('hide',!show);
+  });
+}));
+
+/* ————— LIGHTBOX ————— */
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+let lbi=0;
+function openLb(i){
+  lbi=i;const it=items[i];const img=it.querySelector('img');
+  lbImg.src=img.src.replace('w=900','w=1800');lbImg.alt=img.alt;
+  lbCap.textContent=it.dataset.title+' · '+it.dataset.cat;
+  lb.classList.add('open');if(lenis)lenis.stop();
+}
+function closeLb(){lb.classList.remove('open');if(lenis)lenis.start()}
+function nextLb(d){let n=lbi;for(let k=0;k<items.length;k++){n=(n+d+items.length)%items.length;if(!items[n].classList.contains('hide')){openLb(n);break}}}
+items.forEach((it,i)=>it.addEventListener('click',()=>openLb(i)));
+document.getElementById('lbClose').addEventListener('click',closeLb);
+document.getElementById('lbPrev').addEventListener('click',()=>nextLb(-1));
+document.getElementById('lbNext').addEventListener('click',()=>nextLb(1));
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')nextLb(-1);if(e.key==='ArrowRight')nextLb(1)});
+
+/* ————— CONTACT FORM ————— */
+function sendMsg(ev){
+  ev.preventDefault();
+  const t=document.getElementById('cfToast');
+  t.classList.add('show');
+  ev.target.reset();
+  document.querySelectorAll('.field').forEach(f=>f.classList.remove('filled'));
+  setTimeout(()=>t.classList.remove('show'),5200);
+  return false;
+}
+
+document.querySelector('.cf-submit').addEventListener('click', function(event) {
+  event.preventDefault();
+  const name = document.getElementById('fName') ? document.getElementById('fName').value : '';
+  const email = document.getElementById('fEmail') ? document.getElementById('fEmail').value : '';
+  const phone = document.getElementById('fPhone') ? document.getElementById('fPhone').value : '';
+  const msg = document.getElementById('fMsg') ? document.getElementById('fMsg').value : '';
+  
+  const messageStr = "Name: " + name + "\nEmail: " + email + "\nPhone: " + phone + "\nMessage: " + msg;
+  const encodedMessage = encodeURIComponent(messageStr);
+  window.open('https://wa.me/919555100031?text=Hello%20Gurjan%20Interiors%21%20I%20love%20your%20work.%20I%27d%20like%20to%20discuss%20a%20premium%20interior%20design%20project' + encodedMessage, '_blank');
+});
+
+document.querySelectorAll('.field input,.field textarea').forEach(i=>{
+  i.addEventListener('input',()=>i.parentElement.classList.toggle('filled',!!i.value));
+  i.addEventListener('blur',()=>i.parentElement.classList.toggle('filled',!!i.value));
+});
+
+/* ————— TOP BUTTON ————— */
+document.getElementById('topBtn').addEventListener('click',()=>{lenis?lenis.scrollTo(0,{duration:1.4}):window.scrollTo({top:0,behavior:'smooth'})});
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a1b00bbc6ba4b62a',t:'MTc4NDAyNzA1OA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"7f7b0fd8732c4326aae4b9d58d5c514a","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
